@@ -1,0 +1,9 @@
+{
+  "file_name": "text_data.txt",
+  "target_language": "en",
+  "module_name": "google",
+  "output": "screen",
+  "limit_chars": 600,
+  "limit_words": 100,
+  "limit_sentences": 10
+}
